@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warna dari Figma FurniShop */
+  --color-primary: #416460; 
+  --color-dark-text: #232631;
+  --color-stats-bg: #416460;
+  
+  /* Font Family */
+  --font-inter: "Inter", sans-serif;
+}
+
+:root {
+  font-family: var(--font-inter);
+}
